@@ -375,6 +375,10 @@ a { color: inherit; }
 .ai-works figure.is-big { grid-column: 1 / -1; }
 .ai-works figure.is-big img { cursor: zoom-out; }
 .ai-works figcaption { font-size: .75rem; color: #55555a; margin-top: 6px; line-height: 1.5; }
+/* 直式海報：高度限制在一個螢幕內，置中；點一下才放大成整列寬 */
+.ai-works.fit figure { text-align: center; }
+.ai-works.fit img { width: auto; max-width: 100%; max-height: calc(100dvh - 220px); margin: 0 auto; }
+.ai-works.fit figure.is-big img { width: 100%; max-height: none; }
 .ai-link { font-weight: 700; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .ai-link:hover { color: var(--ink); }
 @media (max-width: 800px) { .ai-works.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -745,7 +749,7 @@ main:focus { outline: none; }
           </button>
           <div class="ai-detail" hidden>
             <h4>作品</h4>
-            <div class="ai-works cols-1"><figure><img loading="lazy" decoding="async" src="img/ai/03-tomato.jpg" alt="番茄海報：紅色トマト大字與冰藍色背景"><figcaption>トマト｜A4 Editorial 海報</figcaption></figure></div>
+            <div class="ai-works cols-1 fit"><figure><img loading="lazy" decoding="async" src="img/ai/03-tomato.jpg" alt="番茄海報：紅色トマト大字與冰藍色背景"><figcaption>トマト｜A4 Editorial 海報</figcaption></figure></div>
             <h4>主題</h4>
             <p>研究日文展示字體「解星 特ミン」的造型特色，搭配 Icy Blue（#B3E6FB）與 Berry Red（#C21121）的冷暖對比，設計一張日式 Editorial 風格的 A4 番茄海報。</p>
             <h4>我做了什麼</h4>
@@ -827,7 +831,7 @@ main:focus { outline: none; }
           </button>
           <div class="ai-detail" hidden>
             <h4>作品</h4>
-            <div class="ai-works cols-1"><figure><img loading="lazy" decoding="async" src="img/ai/06-pride.jpg" alt="Love is Love 2026 Pride Month 海報：黑白網點人像與彩色折角字母"><figcaption>Love is Love｜2026 Pride Month</figcaption></figure></div>
+            <div class="ai-works cols-1 fit"><figure><img loading="lazy" decoding="async" src="img/ai/06-pride.jpg" alt="Love is Love 2026 Pride Month 海報：黑白網點人像與彩色折角字母"><figcaption>Love is Love｜2026 Pride Month</figcaption></figure></div>
             <h4>主題</h4>
             <p>解構臺北設計獎作品〈Audio Rebel 19 Years〉如何把網格秩序和龐克精神結合，再用同樣的手法創作 2026 同志驕傲月海報〈Love is Love〉。</p>
             <h4>我做了什麼</h4>
